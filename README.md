@@ -25,7 +25,7 @@ To further my knowledge of AI through hands on experience in a professional envi
 
 ### 📫 How to reach me: ...
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Liam_Gaffney-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/liamgaffney1/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Liam_Gaffney-blue?style=for-the-badge&logo=LogMein&logoColor=white)](https://www.linkedin.com/in/liamgaffney1/)
 
 [![Email](https://img.shields.io/badge/GMail-Liam_Gaffney-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gaffneylg@gmail.com)
 
