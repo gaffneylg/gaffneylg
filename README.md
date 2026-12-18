@@ -38,7 +38,7 @@ To further my knowledge of AI through hands on experience in a professional envi
 
 <div align="center">
 
-[![Liam's GitHub contribution chart](https://ghchart.rshah.org/39d353/gaffneylg)](https://github.com/gaffneylg)
+[![Liam's GitHub contribution chart](https://ghchart.rshah.org/gaffneylg)](https://github.com/gaffneylg)
 
 </div>
 
